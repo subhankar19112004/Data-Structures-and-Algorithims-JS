@@ -166,7 +166,6 @@ original problem can be constructed using optimal solutions to its
 relevant subproblems.
 
 In simpler terms:
-
 **The best solution to a bigger problem can be built from the best
 solutions to smaller problems.**
 
