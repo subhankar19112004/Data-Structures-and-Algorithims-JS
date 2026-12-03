@@ -25,7 +25,7 @@ let nums1 = [-2, 0, -1];
 let nums2 = [-2, 3, -4];
 let nums3 = [2, -5, 3, 1, -4, 0, -10, 2, 8];
 
-
+// Approach - 1
 var maxProduct = function (nums) {
     let n = nums.length;
     let maxProdSofar = nums[0];
