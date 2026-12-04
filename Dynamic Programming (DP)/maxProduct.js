@@ -51,3 +51,40 @@ console.log(maxProduct(nums));
 console.log(maxProduct(nums1));
 console.log(maxProduct(nums2));
 console.log(maxProduct(nums3));
+
+
+// Approach - 2
+
+var maxProduct1 = function (nums) {
+    let n = nums.length;
+    let ltrProd = rtlProd = 1;
+    let totalMax = -Infinity;
+
+    for (let i = 0; i < n; i++) {
+        ltrProd *= nums[i];
+        // We can also write the two loops in this siongle loop, but for better understanding, we are writing it in two loops.
+        /**
+         * rtlProd *= nums[n - 1 - i];
+         * totalMax = Math.max(rtlProd, totalMax, ltrProd);
+         * if (rtlProd == 0) rtlProd = 1;
+         */
+        totalMax = Math.max(ltrProd, totalMax);
+        if (ltrProd == 0) ltrProd = 1;
+    }
+
+    for (let i = n - 1; i >= 0; i--) {
+        rtlProd *= nums[i];
+        totalMax = Math.max(totalMax, rtlProd);
+        if (rtlProd == 0) rtlProd = 1;
+    }
+    return totalMax;
+};
+
+// Time Complexity: O(n) - We traverse the array twice, so the time complexity is linear.
+// Space Complexity: O(1) - We are using a constant amount of space for variables, so the space complexity is constant.
+
+// Test cases
+console.log(maxProduct1(nums));
+console.log(maxProduct1(nums1));
+console.log(maxProduct1(nums2));
+console.log(maxProduct1(nums3));
