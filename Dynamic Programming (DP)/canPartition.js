@@ -17,6 +17,23 @@
 // 1 <= nums.length <= 200
 // 1 <= nums[i] <= 100
 
+// Visualization of 2D DP array for the input [1, 5, 11, 5] and sum = 11
+// The DP array will have dimensions (sum/2 + 1) x (nums.length + 1)
+// [
+//   [true, false, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, false, false, false],
+//   [true, true, true, false, false]
+// ]
+
 var canPartition = function (nums) {
     let sum = nums.reduce((acc, curr) => acc + curr, 0);
     if (sum % 2 !== 0) return false;
