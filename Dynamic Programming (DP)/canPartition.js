@@ -51,7 +51,8 @@ var canPartition = function (nums) {
                 return true;
             }
         }
-        return dp[remS][start] = false;
+        dp[remS][start] = false
+        return false;
     }
     console.log(dp);
     return fun(sum, 0);
