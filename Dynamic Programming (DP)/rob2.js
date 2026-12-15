@@ -23,6 +23,12 @@
 // 1 <= nums.length <= 100
 // 0 <= nums[i] <= 1000
 
+// The only difference between this problem and the previous one is that the houses are arranged in a circle.
+// This means that the first and last houses are adjacent to each other.
+// So we need to consider two cases:
+// 1. Rob the first house and not the last house
+// 2. Do not rob the first house and rob the last house
+
 let nums = [2, 3, 2];
 let nums1 = [1, 2, 3, 1];
 let nums2 = [2, 1, 1, 2];
